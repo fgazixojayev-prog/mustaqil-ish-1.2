@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ali Warehouse — Tovarlar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body onload="kartalarniChiz()">
+
+  <!-- Yuqori menyu -->
+  <header class="header">
+    <div class="container nav">
+      <a href="index.html" class="logo">ali warehouse</a>
+      <nav class="menu">
+        <a href="partnorlar.html">Partnorlar</a>
+        <a href="index.html" class="faol">Tovarlar</a>
+        <a href="#mahsulotlar">Qidiruv</a>
+      </nav>
+      <a href="kirish.html" class="btn">Kirish</a>
+    </div>
+  </header>
+
+  <!-- Katta blok -->
+  <section class="hero">
+    <div class="container hero-ichi">
+      <div class="hero-matn">
+        <h1>Kerakli mahsulotlar. Hammasi bir joyda.</h1>
+        <!-- Tugma tovarlar sahifasiga olib boradi (kirmagan bo'lsa kirish sahifasiga yuboriladi) -->
+        <a href="mahsulotlar.html" class="btn">Tovarlarni ko'rish</a>
+      </div>
+
+      <div class="hero-karta">
+        <h3>Oddiy. Aniq. Qulay.</h3>
+        <p>Ombor qoldiqlarini bir qarashda ko'ring.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mahsulotlar bo'limi -->
+  <section class="container bolim" id="mahsulotlar">
+    <div class="bolim-sarlavha">
+      <h2>Mahsulotlar</h2>
+      <a href="mahsulotlar.html">Barcha tovarlar</a>
+    </div>
+
+    <!-- Qidiruv: tugma bosilganda kartalar filtrlanadi -->
+    <div class="qidiruv-qator">
+      <input id="qidiruv" placeholder="Mahsulot nomini kiriting">
+      <button class="btn" onclick="kartalarniChiz()">Qidiruv</button>
+    </div>
+
+    <!-- Kartalar JavaScript orqali shu yerga chiziladi -->
+    <div id="kartalar" class="kartalar"></div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <span>ali warehouse</span>
+      <span>Sodda ombor boshqaruvi</span>
+    </div>
+  </footer>
+
+  <!-- Footer -->
+  <footer class="footer-katta">
+    <div class="container">
+      <div class="footer-ustunlar">
+
+        <div class="footer-ustun">
+          <h4>Tovarlar</h4>
+          <a href="index.html">Bosh sahifa</a>
+          <a href="index.html#mahsulotlar">Mahsulot qidiruv</a>
+          <a href="mahsulotlar.html">Barcha tovarlar</a>
+          <a href="partnorlar.html">Brendlar</a>
+        </div>
+
+        <div class="footer-ustun">
+          <h4>Partnorlar</h4>
+          <a href="partnorlar.html">Ishonchli hamkorlar</a>
+          <a href="partnorlar.html">365 kun</a>
+          <a href="partnorlar.html">SABER</a>
+          <a href="partnorlar.html">ARIEL</a>
+        </div>
+
+        <div class="footer-ustun">
+          <h4>Foydalanuvchi</h4>
+          <a href="kirish.html">Kirish</a>
+          <a href="registratsiya.html">Ro'yxatdan o'tish</a>
+          <a href="mahsulotlar.html">Ombor qoldiqlari</a>
+          <a href="admin.html">Admin panel</a>
+        </div>
+
+        <div class="footer-ustun">
+          <h4>Kompaniya</h4>
+          <a href="index.html">Ali Warehouse haqida</a>
+          <a href="partnorlar.html">Yetkazib beruvchilar</a>
+          <a href="#">Maxfiylik siyosati</a>
+          <a href="#">Bog'lanish</a>
+        </div>
+
+      </div>
+
+      <div class="footer-pastki">
+        <span>O'zbekiston (O'zbekcha)</span>
+        <div class="footer-pastki-havolalar">
+          <a href="#">Foydalanish shartlari</a>
+          <a href="#">Maxfiylik</a>
+          <a href="#top" class="tepa-btn">Yuqoriga ↑</a>
+          <span>© 2026 Ali Warehouse</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

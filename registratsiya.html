@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ali Warehouse — Ro'yxatdan o'tish</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Yuqori menyu -->
+  <header class="header">
+    <div class="container nav">
+      <a href="index.html" class="logo">ali warehouse</a>
+      <nav class="menu">
+        <a href="partnorlar.html">Partnorlar</a>
+        <a href="index.html">Tovarlar</a>
+      </nav>
+      <a href="kirish.html" class="btn">Kirish</a>
+    </div>
+  </header>
+
+  <!-- Ro'yxatdan o'tish oynasi -->
+  <div class="kirish-oyna">
+    <h2>Ro'yxatdan o'tish</h2>
+
+<input id="regLogin" placeholder="Login (kamida 3 ta belgi)" autocomplete="off">
+    <input id="regParol" type="password" placeholder="Parol (kamida 4 ta belgi)" autocomplete="new-password">
+    <input id="regParol2" type="password" placeholder="Parolni takrorlang" autocomplete="new-password">
+
+    <button class="btn" onclick="royxatdanOtish()">Ro'yxatdan o'tish</button>
+
+    <!-- Xato yoki muvaffaqiyat xabari -->
+    <p id="regXabar" class="xabar"></p>
+
+    <p class="almashish-havola">
+      Akkauntingiz bormi? <a href="kirish.html">Kirish</a>
+    </p>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <span>ali warehouse</span>
+      <span>Sodda ombor boshqaruvi</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
